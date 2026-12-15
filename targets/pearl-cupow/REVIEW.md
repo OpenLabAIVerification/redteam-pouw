@@ -164,7 +164,7 @@ Assumption 1 is stated for $A = B = 0$. In verified inference the prover chooses
 
 ### 6.1 Usefulness and binding (F1)
 
-`[paper]`. Basu measured mining on the live network dominated by matrix products with no AI workload: miners could choose inputs and dropped real serving for higher hash rate. The proof shows that some matrices were multiplied, not where they came from. For compute verification the certified work must be the declared model on the declared requests, so a PoUW ticket must bind to a proof of inference: the committed weights and the activations of a served request. How tickets compose with a ZK proof of inference is open ([knowledge base: PoUW + ZK composition](https://github.com/ai-verification-observatory/knowledge-base/blob/main/problems/pouw-zk-composition.md)); in sumcheck-based provers the block partial sums are never materialised, in circuit-based provers they may already be in the witness `[draft]`.
+`[paper]`. Basu measured mining on the live network dominated by matrix products with no AI workload: miners could choose inputs and dropped real serving for higher hash rate. The proof shows that some matrices were multiplied, not where they came from. For compute verification the certified work must be the declared model on the declared requests, so a PoUW ticket must bind to a proof of inference: the committed weights and the activations of a served request. How tickets compose with a ZK proof of inference is open ([knowledge base: PoUW + ZK composition](https://github.com/OpenLabAIVerification/knowledge-base/blob/main/problems/pouw-zk-composition.md)); in sumcheck-based provers the block partial sums are never materialised, in circuit-based provers they may already be in the witness `[draft]`.
 
 ### 6.2 Lottery variance against full commitment (F3)
 
@@ -200,7 +200,7 @@ The plan's numpy prototype gives the BF16 figures used in §5.3: RMS of $R_A$ is
 
 ## 8. Limitations and open problems
 
-1. **Assumption 1 has no quantified statement.** The research plan for it is in [assumption.md](assumption.md). A version that closes F4, F5 and F2 must fix the device (its $W$), allow preprocessing of all public noise, quantify over every input the policy admits and every recognisable set of tiles of non-negligible density, and bound $\varepsilon$ below by the slack the policy concedes. ([knowledge base: floating-point PoUW soundness](https://github.com/ai-verification-observatory/knowledge-base/blob/main/problems/pouw-floating-point-soundness.md), [concrete hardness](https://github.com/ai-verification-observatory/knowledge-base/blob/main/problems/pouw-concrete-hardness.md).)
+1. **Assumption 1 has no quantified statement.** The research plan for it is in [assumption.md](assumption.md). A version that closes F4, F5 and F2 must fix the device (its $W$), allow preprocessing of all public noise, quantify over every input the policy admits and every recognisable set of tiles of non-negligible density, and bound $\varepsilon$ below by the slack the policy concedes. ([knowledge base: floating-point PoUW soundness](https://github.com/OpenLabAIVerification/knowledge-base/blob/main/problems/pouw-floating-point-soundness.md), [concrete hardness](https://github.com/OpenLabAIVerification/knowledge-base/blob/main/problems/pouw-concrete-hardness.md).)
 2. **Binding to inference** (F1) is a protocol question, not a hardness question, and is the gap that decides whether PoUW gives evidence of declared inference at all.
 3. **No hardware ceiling** (R6). Without a public best kernel per chip, the threshold has nothing to be a fraction of. TPoW's leaderboard is the model.
 4. **Attention and memory-bound work** are not covered: only GEMMs with a committed operand carry noise.
@@ -222,7 +222,7 @@ python -I analysis/pouw_audit_and_lottery.py   # §6.2, about 30 s
 | Basu, [arXiv:2606.04819](https://arxiv.org/abs/2606.04819) | usefulness gap on the live network |
 | Badash et al., Hawkeye, [arXiv:2603.20421](https://arxiv.org/abs/2603.20421) | bit-exact tensor-core semantics |
 | Kubů, [Proof of useful work for verifying AI treaties](https://ondrejkubu.github.io/writing/pouw-verification.html) | mode C, required coverage of capacity |
-| Kubů, open problem on Assumption 1 (Iliad batch 2, Nov 2026); copy in [`poc-proof-useful-work`](https://github.com/ai-verification-observatory/poc-proof-useful-work/blob/main/docs/pearl-quantized-noise.tex) | settings (a) to (c), range searching |
+| Kubů, open problem on Assumption 1 (Iliad batch 2, Nov 2026); copy in [`poc-proof-useful-work`](https://github.com/OpenLabAIVerification/poc-proof-useful-work/blob/main/docs/pearl-quantized-noise.tex) | settings (a) to (c), range searching |
 | `pearl_holes` (unreviewed notes, Sep 2026, not in this repository) | F4, F5, F6, F7 |
 | Visaya, experimental plan for the SASH arena (draft, 30 Nov 2026) | §7 |
 | [TPoW-v1 security review](https://github.com/Lucid-Computing/autoresearch-challenge-tpow/blob/main/docs/SECURITY-REVIEW.md), [research notes](https://github.com/Lucid-Computing/autoresearch-challenge-tpow/blob/main/docs/RESEARCH.md) | format, requirements |

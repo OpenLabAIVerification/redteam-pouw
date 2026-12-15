@@ -11,7 +11,7 @@ Theory first red teaming of proof of useful work, exhaustion schemes and proof o
 1. **State the level.** Every claim, bound and attack names its adversary level from `threat-models/adversary-levels.md` and its assumptions.
 2. **No bound without a proof.** A bound links its proof or proof sketch. Anything else is labelled `conjecture`.
 3. **No attack without a cost.** Each attack says what the adversary spends (hardware, time, memory, money) and what it gains (slowdown avoided, advantage, work faked).
-4. **Never run an attack** on a live service, third-party infrastructure or anyone's data. Running code belongs in a scoped engagement in the [redteam](https://github.com/ai-verification-observatory/redteam) repository.
+4. **Never run an attack** on a live service, third-party infrastructure or anyone's data. Running code belongs in a scoped engagement in the [redteam](https://github.com/OpenLabAIVerification/redteam) repository.
 5. **Breaks in schemes owned outside the organisation stay private** until the human running the work says otherwise. Do not commit them on any branch.
 6. **Quote sources.** A number from a target's README or paper carries the link and the conditions it was measured under.
 7. **Never merge, publish or contact anyone** outside the organisation.
@@ -19,7 +19,7 @@ Theory first red teaming of proof of useful work, exhaustion schemes and proof o
 
 ## Knowledge base
 
-Shared findings live in https://github.com/ai-verification-observatory/knowledge-base. Read `index.md` and the relevant track before starting a target. Results go there as findings, following its `AGENTS.md`.
+Shared findings live in https://github.com/OpenLabAIVerification/knowledge-base. Read `index.md` and the relevant track before starting a target. Results go there as findings, following its `AGENTS.md`.
 
 ## Commands
 
